@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.operelio/operelio",
+  "title": "Operelio",
+  "description": "AI RevOps agent: clean, route and push leads into HubSpot, Salesforce and Pipedrive.",
+  "version": "1.0.1",
+  "websiteUrl": "https://operelio.com/developers/mcp-server",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://operelio.com/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Operelio/operelio-mcp",
+    "source": "github"
+  }
+}
