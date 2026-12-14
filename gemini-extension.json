@@ -1,0 +1,10 @@
+{
+  "name": "operelio",
+  "version": "1.0.1",
+  "description": "Clean, route and push leads into HubSpot, Salesforce and Pipedrive with Operelio. Sign in with your Operelio account when Gemini CLI asks.",
+  "mcpServers": {
+    "operelio": {
+      "httpUrl": "https://operelio.com/api/mcp"
+    }
+  }
+}
